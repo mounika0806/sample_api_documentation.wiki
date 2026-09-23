@@ -22,7 +22,7 @@ Access the ISOCS Ground Station Operator Portal securely.
 
 Follow these steps to access your account:
 
-1. Click on the **[Login URL](https://example.com)** to open the login page.
+1. Click on the **[Login URL](https://dev.astraview.in/)** to open the login page.
 2. Enter your **Username** and **Password** into the respective fields.
 3. Click the **Sign In** button.
 
