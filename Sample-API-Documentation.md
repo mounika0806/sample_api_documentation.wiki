@@ -18,3 +18,15 @@ Access the ISOCS Ground Station Operator Portal securely.
 * Enter your registered `username` and `password.`
 * Click `Sign In `to securely access the portal.
 
+## 🔑 Logging In
+
+Follow these steps to access your account:
+
+1. Click on the **[Login URL](https://example.com)** to open the login page.
+2. Enter your **Username** and **Password** into the respective fields.
+3. Click the **Sign In** button.
+
+![Login Page Screen](https://githubusercontent.com)
+
+> 💡 **Tip:** If you forgot your password, click the **Forgot Password?** link located right below the Sign In button to reset it.
+
