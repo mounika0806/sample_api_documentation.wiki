@@ -27,6 +27,8 @@ Follow these steps to access your account:
 3. Click the **Sign In** button.
 
 ![Login Page Screen](https://githubusercontent.com)
+<img width="1848" height="897" alt="image" src="https://github.com/user-attachments/assets/bc14dc2f-9750-4de7-a5fc-8c296a7638c9" />
+
 
 > 💡 **Tip:** If you forgot your password, click the **Forgot Password?** link located right below the Sign In button to reset it.
 
