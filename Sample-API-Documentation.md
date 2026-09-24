@@ -38,13 +38,13 @@ Now that your account is active, you can access the platform at any time.
 3. Enter your newly created **Password**.
 4. Click the **Sign In** button to access your dashboard.
 
-# 🛰️ Satellite Imagery Services
+# Satellite Imagery Services
 
 Our platform offers three primary ways to acquire satellite imagery: **Archive Search**, **Tasking**, and **Feasibility Analysis**. Use this guide to understand how each service works and when to use them.
 
 ---
 
-## 🔍 Archive Search
+## Archive Search
 Archive Search helps you find existing, historical satellite imagery from our comprehensive vendor collections.
 
 ### When to use Archive
@@ -53,7 +53,7 @@ Archive Search helps you find existing, historical satellite imagery from our co
 
 ---
 
-## 🚀 Tasking the Satellite
+## Tasking the Satellite
 Tasking is the process of requesting a satellite to capture **brand-new imagery** of a specific location at a future date. Unlike Archive Search, tasking schedules a fresh, upcoming acquisition.
 
 ### When to use Tasking
@@ -64,23 +64,23 @@ Tasking is the process of requesting a satellite to capture **brand-new imagery*
 
 ---
 
-## 📊 Feasibility Analysis
+##  Feasibility Analysis
 A Feasibility Analysis lets you check whether a specific satellite vendor can successfully image your location within your requested time window **before** you place a paid tasking order. 
 
-> ⚠️ **Important:** Running a feasibility analysis prevents you from accidentally placing orders for areas or times that a vendor cannot physically serve.
+> **Important:** Running a feasibility analysis prevents you from accidentally placing orders for areas or times that a vendor cannot physically serve.
 
 ### When to use Feasibility
 * **High-Priority Orders:** Always run this before placing a high-priority or high-cost tasking order.
 * **Challenging Environments:** Essential when imaging difficult locations (like polar regions) or tight, narrow time windows.
 * **Angle Verification:** Use this to verify if a SAR vendor can cover your exact Area of Interest (AOI) at your required capture angle.
 
-# 🖥️ Dashboard & Interface Guide
+# Dashboard & Interface Guide
 
 Learn how to navigate the platform dashboard, use the powerful search tools, and define your Area of Interest (AOI) on the map.
 
 ---
 
-## 🧭 Dashboard Overview
+## Dashboard Overview
 
 The top navigation bar provides quick access to your account utilities:
 * **Order:** Track your current and past imagery purchases.
@@ -93,7 +93,7 @@ The top navigation bar provides quick access to your account utilities:
 
 ---
 
-## 🔍 How to Perform a Search
+## How to Perform a Search
 
 Follow these four steps to locate your target satellite imagery:
 
@@ -118,7 +118,7 @@ Filter your timeframe based on your data needs:
 
 ---
 
-## 🗺️ Map Drawing Tools
+## Map Drawing Tools
 
 Use the mapping tools to manually mark out your Area of Interest (AOI) or Point of Interest (POI).
 
@@ -139,7 +139,7 @@ Use the mapping tools to manually mark out your Area of Interest (AOI) or Point 
 
 ---
 
-## 📁 Uploading Area Files
+## Uploading Area Files
 
 If you already have geographical boundary files prepared, you can upload them directly into the platform instead of drawing them.
 
