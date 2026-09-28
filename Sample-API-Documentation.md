@@ -161,5 +161,5 @@ Ensure your local spatial data matches one of these three accepted file formats:
 1. Browse your computer and select your prepared file.
 2. Confirm the upload to render the boundaries onto your dashboard map.
 
-
+[Contact](mailto:mounika@dhruvaspace.com)
 
