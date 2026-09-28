@@ -17,7 +17,7 @@ Before logging in, you must verify your access via email.
 
 > **Can't find the email?** Check your **Spam** or **Promotions** folder if it does not appear in your main inbox within a few minutes.
 
-![Mail Invite](https://githubusercontent.com)
+<img width="661" height="430" alt="Mail_Invite" src="https://github.com/user-attachments/assets/14909ee7-c010-4068-97e9-49977a123eaf" />
 
 ---
 
@@ -30,6 +30,8 @@ Once you click the link, you will be automatically redirected to our secure pass
 
 *Tip: Choose a password that includes a mix of letters, numbers, and symbols to keep your account safe.*
 
+<img width="661" height="430" alt="Password_Creation" src="https://github.com/user-attachments/assets/20ed151e-9721-4a6b-a9be-a1efbe165de6" />
+
 ---
 
 ### Step 3: Log In to Your Account
@@ -40,6 +42,7 @@ Now that your account is active, you can access the platform at any time.
 3. Enter your newly created **Password**.
 4. Click the **Sign In** button to access your dashboard.
 
+---
 # Satellite Imagery Services
 
 Our platform offers three primary ways to acquire satellite imagery: **Archive Search**, **Tasking**, and **Feasibility Analysis**. Use this guide to understand how each service works and when to use them.
