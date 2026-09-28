@@ -2,6 +2,8 @@
 
 Dhruva Space's AstraView is a Space-based Imagery Services solution developed to meet the needs of organisations based on three paradigms: resolution, revisit, and cost. AstraView offers seamless access to a vast array of satellite imagery, providing a cost-effective, high-resolution, and quick-turnaround solution for any end user.
 
+![Mail_Invite](https://github.com/mounika0806/sample_api_documentation/blob/main/Mail_Invite.png)
+
 # Getting Started
 
 Welcome to the platform! Follow this simple 3-step guide to activate your account and log in for the first time.
