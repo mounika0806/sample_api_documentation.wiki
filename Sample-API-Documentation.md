@@ -4,6 +4,11 @@ Dhruva Space's AstraView is a Space-based Imagery Services solution developed to
 
 ![Mail_Invite](https://github.com/mounika0806/sample_api_documentation/blob/main/Mail_Invite.png)
 
+
+
+<img width="661" height="430" alt="Password_creation" src="https://github.com/user-attachments/assets/878cb599-fdf2-44b5-9bae-ca5d4e80720c" />
+
+
 # Getting Started
 
 Welcome to the platform! Follow this simple 3-step guide to activate your account and log in for the first time.
