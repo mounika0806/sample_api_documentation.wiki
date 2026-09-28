@@ -16,6 +16,7 @@ Before logging in, you must verify your access via email.
 3. Open the email and click the **Activation Link** inside.
 
 > **Can't find the email?** Check your **Spam** or **Promotions** folder if it does not appear in your main inbox within a few minutes.
+![Mail Invite](https://githubusercontent.com)
 
 ---
 
